@@ -2,7 +2,7 @@
 
 We create an independent platform abstraction layer, with no external library dependencies. Designed for **Win32** + **OpenGL 3.3 Core**. By **C++20**. This layer is exposed via a pure C **ABI** (defined in the file `platform.h`)
 
-This repository serves as the foundational hardware and OS boundary for a modular reconstruction of **Minecraft Beta 1.7.3**
+This repository serves as the foundational hardware and OS boundary for a modular reconstruction of **MC b173**
 
 Its purpose is to encapsulate all Windows-specific headers, context initialization, and hardware I/O behind a simple and deterministic C interface, ensuring that each high-level driver module remains entirely independent of the OS
 

@@ -20,7 +20,17 @@ This Module is an isolated and closed module, it doesn't contain **game logic**,
 ### What is Excluded
 * ANYTHING RELATED TO RENDER/GAME/PHYSICS/.. AND DOESN'T HELP IN PLATFORM-ONLY FEATURES
 
-## 2. Module Structure
+## 2. Verification & Screenshots
+
+| High-Resolution Clock & Audio Tests (`test_clock.exe`) | OpenGL 3.3 Core Window & Custom Icon (`test_sandbox.exe`) |
+| :---: | :---: |
+| ![Clock and Audio Test](Screenshots/pic1.jpeg) | ![OpenGL 3.3 Window](Screenshots/pic2.jpeg) |
+
+**Live Input, VSync & PCM Audio Event Stream (`test_sandbox.exe`):**
+
+![Input and Audio Stream](Screenshots/pic3.jpeg)
+
+## 3. Module Structure
 
 The codebase contains **8 focused, single-responsibility files** (1 public C header and 7 internal C++20 implementation files):
 
